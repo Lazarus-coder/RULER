@@ -1,0 +1,69 @@
+4096 qa_1 counts by (docs, first source slot) {(20, 19): 500} all starts in last quarter 500
+4096 qa_2 counts by (docs, first source slot) {(10, 9): 6, (20, 19): 245, (30, 28): 249} all starts in last quarter 83
+Inferred sample 4096 qa_1 n=20, unique references 16 all starts in final quarter 20 bounds from references alone (20, 20) hits {'adakv_manifold_kv': 18, 'adakv_keydiff': 18, 'snapkv': 17}
+Inferred sample 4096 qa_2 n=20, unique references 18 all starts in final quarter 2 bounds from references alone (2, 3) hits {'adakv_manifold_kv': 15, 'adakv_keydiff': 14, 'snapkv': 12}
+8192 qa_1 counts by (docs, first source slot) {(40, 30): 7, (50, 20): 493} all starts in last quarter 1
+8192 qa_2 counts by (docs, first source slot) {(40, 30): 3, (50, 20): 197, (60, 27): 300} all starts in last quarter 127
+Inferred sample 8192 qa_1 n=20, unique references 16 all starts in final quarter 0 bounds from references alone (0, 0) hits {'adakv_manifold_kv': 19, 'adakv_keydiff': 17, 'snapkv': 18}
+Inferred sample 8192 qa_2 n=20, unique references 18 all starts in final quarter 5 bounds from references alone (5, 6) hits {'adakv_manifold_kv': 14, 'adakv_keydiff': 16, 'snapkv': 16}
+16384 qa_1 counts by (docs, first source slot) {(80, 51): 1, (90, 65): 499} all starts in last quarter 36
+16384 qa_2 counts by (docs, first source slot) {(100, 71): 3, (110, 77): 128, (120, 85): 306, (130, 96): 63} all starts in last quarter 15
+Inferred sample 16384 qa_1 n=20, unique references 16 all starts in final quarter 1 bounds from references alone (1, 1) hits {'adakv_manifold_kv': 18, 'adakv_keydiff': 18, 'snapkv': 16}
+Inferred sample 16384 qa_2 n=20, unique references 18 all starts in final quarter 0 bounds from references alone (0, 0) hits {'adakv_manifold_kv': 14, 'adakv_keydiff': 15, 'snapkv': 12}
+Blank predictions Qwen random75 {'qa_1': 3, 'qa_2': 2}
+Blank predictions Llama random75 {'qa_1': 135, 'qa_2': 108}
+Verified 20 KVPress and 18 ManifoldKV QA scores. Shared SQuAD paragraphs 31
+4K hits by arm ['base', 'stream75', 'stream87.5', 'snap75', 'random75']
+Paired gains/losses for the last four arms vs base, then stream87.5 vs stream75
+SQuAD        all   Qwen  500   408   426   401   273   103     27/9   28/35  15/150   5/310    7/32
+SQuAD        all   Llama 500   439   443   412   281     5    17/13   19/46  10/168   0/434    6/37
+SQuAD        early Qwen   43    38    38    15    19    11      1/1    0/23    1/20    0/27    0/23
+SQuAD        early Llama  43    40    40    10    17     0      1/1    0/30    1/24    0/40    0/30
+SQuAD        mixed Qwen    2     2     2     1     0     0      0/0     0/1     0/2     0/2     0/1
+SQuAD        mixed Llama   2     2     2     1     1     0      0/0     0/1     0/1     0/2     0/1
+SQuAD        late  Qwen  455   368   386   385   254    92     26/8   28/11  14/128   5/281     7/8
+SQuAD        late  Llama 455   397   401   401   263     5    16/12   19/15   9/143   0/392     6/6
+shared       all   Qwen  131   109   115    92    71    36      8/2    8/25    5/43    1/74    1/24
+shared       all   Llama 131   121   121    91    72     1      3/3    2/32    2/51   0/120    0/30
+shared       early Qwen   43    38    38    15    19    11      1/1    0/23    1/20    0/27    0/23
+shared       early Llama  43    40    40    10    17     0      1/1    0/30    1/24    0/40    0/30
+shared       mixed Qwen    1     1     1     1     0     0      0/0     0/0     0/1     0/1     0/0
+shared       mixed Llama   1     1     1     1     1     0      0/0     0/0     0/0     0/1     0/0
+shared       late  Qwen   87    70    76    76    52    25      7/1     8/2    4/22    1/46     1/1
+shared       late  Llama  87    80    80    80    54     1      2/2     2/2    1/27    0/79     0/0
+Shared paragraphs, net loss/tie/gain Qwen early 19 12 0
+Shared paragraphs, net loss/tie/gain Qwen late 1 29 1
+Shared paragraphs, net loss/tie/gain Llama early 23 8 0
+Shared paragraphs, net loss/tie/gain Llama late 0 31 0
+HotpotQA     all   Qwen  500   317   202   160   209    97   20/135  15/172  11/119   9/229   14/56
+HotpotQA     all   Llama 500   312   202   152   188    23   24/134  19/179   9/133   3/292   15/65
+HotpotQA     early Qwen  151    97    27    28    54    25     5/75    6/75    5/48    3/75     7/6
+HotpotQA     early Llama 151    90    30    24    48     7     3/63    1/67    2/44    1/84    5/11
+HotpotQA     mixed Qwen  266   167   124    90   118    53    14/57    7/84    6/55   5/119    5/39
+HotpotQA     mixed Llama 266   168   119    86   104    13    16/65   12/94    6/70   1/156    7/40
+HotpotQA     late  Qwen   83    53    51    42    37    19      1/3    2/13    0/16    1/35    2/11
+HotpotQA     late  Llama  83    54    53    42    36     3      5/6    6/18    1/19    1/52    3/14
+HotpotQA-10  all   Qwen    6     5     2     2     3     1      0/3     0/3     0/2     0/4     0/0
+HotpotQA-10  all   Llama   6     5     3     3     3     0      0/2     0/2     0/2     0/5     0/0
+HotpotQA-10  early Qwen    4     3     0     0     1     0      0/3     0/3     0/2     0/3     0/0
+HotpotQA-10  early Llama   4     3     1     1     2     0      0/2     0/2     0/1     0/3     0/0
+HotpotQA-10  mixed Qwen    1     1     1     1     1     1      0/0     0/0     0/0     0/0     0/0
+HotpotQA-10  mixed Llama   1     1     1     1     0     0      0/0     0/0     0/1     0/1     0/0
+HotpotQA-10  late  Qwen    1     1     1     1     1     0      0/0     0/0     0/0     0/1     0/0
+HotpotQA-10  late  Llama   1     1     1     1     1     0      0/0     0/0     0/0     0/1     0/0
+HotpotQA-20  all   Qwen  245   149    95    79   114    43    11/65    8/78    7/42   3/109    8/24
+HotpotQA-20  all   Llama 245   154    96    70   105    14     9/67    7/91    2/51   2/142    6/32
+HotpotQA-20  early Qwen   77    50    12    14    30    11     2/40    2/38    1/21    0/39     3/1
+HotpotQA-20  early Llama  77    48    14    10    28     4     2/36    0/38    0/20    1/45     1/5
+HotpotQA-20  mixed Qwen  135    74    59    45    62    21     9/24    6/35    6/18    3/56    4/18
+HotpotQA-20  mixed Llama 135    84    58    41    58     9     4/30    3/46    1/27    1/76    4/21
+HotpotQA-20  late  Qwen   33    25    24    20    22    11      0/1     0/5     0/3    0/14     1/5
+HotpotQA-20  late  Llama  33    22    24    19    19     1      3/1     4/7     1/4    0/21     1/6
+HotpotQA-30  all   Qwen  249   163   105    79    92    53     9/67    7/91    4/75   6/116    6/32
+HotpotQA-30  all   Llama 249   153   103    79    80     9    15/65   12/86    7/80   1/145    9/33
+HotpotQA-30  early Qwen   70    44    15    14    23    14     3/32    4/34    4/25    3/33     4/5
+HotpotQA-30  early Llama  70    39    15    13    18     3     1/25    1/27    2/23    0/36     4/6
+HotpotQA-30  mixed Qwen  130    92    64    44    55    31     5/33    1/49    0/37    2/63    1/21
+HotpotQA-30  mixed Llama 130    83    60    44    46     4    12/35    9/48    5/42    0/79    3/19
+HotpotQA-30  late  Qwen   49    27    26    21    14     8      1/2     2/8    0/13    1/20     1/6
+HotpotQA-30  late  Llama  49    31    28    22    16     2      2/5    2/11    0/15    1/30     2/8
